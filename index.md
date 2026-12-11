@@ -20,6 +20,7 @@ permalink: /
   数値を自分で登録する必要はありません。カタログ側の訂正は、確認のうえ取り込めます
 - **遊技結果をその場で入力**。回転数・大当り・振り分け・RUSH の終了などを、モードに沿って記録します
 - **実戦値をスペック表風に表示**。初当り確率、RUSH 突入率、振り分けの実績を、スペック表のような表と円グラフで確認できます
+- **実戦値を1枚の画像で共有**。マイスペックを1枚の画像にして、コピーや共有で SNS にそのまま貼れます
 - **遊技記録はお使いの端末の中だけに保存**されます。アカウント登録は不要で、記録が外部へ送られることはありません
 
 <!-- 画面の画像は App Store 掲載用 (6.5 インチ枠) の画像を半分に縮めて流用している (別途撮らない)。
@@ -30,6 +31,7 @@ permalink: /
   <img src="{{ '/assets/screenshots/record.jpg' | relative_url }}" alt="記録入力の画面。回転数を入れてボタンで記録" width="642" height="1389" style="width: 100%; height: auto;">
   <img src="{{ '/assets/screenshots/my-spec.jpg' | relative_url }}" alt="マイスペックの画面。初当り確率や RUSH 突入率の実戦値" width="642" height="1389" style="width: 100%; height: auto;">
   <img src="{{ '/assets/screenshots/my-spec-chart.jpg' | relative_url }}" alt="マイスペックの画面。大当り振り分けの実績を円グラフで表示" width="642" height="1389" style="width: 100%; height: auto;">
+  <img src="{{ '/assets/screenshots/share-card.jpg' | relative_url }}" alt="画像で共有の画面。実戦値を1枚の画像にしてコピー・共有" width="642" height="1389" style="width: 100%; height: auto;">
 </div>
 
 ## ご注意
